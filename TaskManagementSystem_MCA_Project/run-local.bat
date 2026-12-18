@@ -1,3 +1,0 @@
-@echo off
-echo Starting Task Management System...
-call mvn spring-boot:run
